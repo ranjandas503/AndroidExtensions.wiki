@@ -7,3 +7,9 @@ Dispose all logs, means all logs are now not be printed, this is false by defaul
 
 * `doubleClickDuration(duration:Long)`  
 Set default duration of double click, default is set to 1000L i.e., 1 sec. This method is used with `canClickAgain()` method. See the method description for more details.  
+
+**ConstantUtils**  
+This object holds constant variables which we mainly use like name regex, email regex and much more. See the class for more details  
+
+**DateUtils**  
+This object holds constant variables which we mainly used for time. See the class for more details  
