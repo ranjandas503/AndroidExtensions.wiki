@@ -1,3 +1,3 @@
 [Constant Objects](https://github.com/ranjandas503/AndroidExtensions/wiki/Custom-Objects-&-Constants)  
-### Constant Classes 
-### Extension Functions  
+[Custom Classes](https://github.com/ranjandas503/AndroidExtensions/wiki/CustomClasses)
+[Extension Functions](https://github.com/ranjandas503/AndroidExtensions/wiki/Extension-Functions)
