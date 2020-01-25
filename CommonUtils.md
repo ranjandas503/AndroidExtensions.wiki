@@ -6,3 +6,6 @@ Set adapter of recyclerView. Pass your recyclerView and your adapter(must extend
 
 * `initRecyclerViewAdapter(recyclerView: RecyclerView, yourAdapter: T, yourLayoutManager:RecyclerView.LayoutManager, fixedSize: Boolean = true)`  
 Set adapter of recyclerView. Pass your recyclerView and your adapter(must extend RecyclerView.Adapter) and layout manager for Recyclerview and fixed or vary size of recyclerView(default is true).  
+
+* `removeDuplicateFromArray(duplicates: Array<T>): Array<T>`  
+Remove duplicates from array. Pass your duplicate array. Or you can pass your list as `list.toTypedArray()` or something like that.  
