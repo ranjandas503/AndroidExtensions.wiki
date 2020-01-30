@@ -10,5 +10,9 @@ This abstract class is responsible for loading of data in Recyclerview. It's jus
 This class is responsible for handling permissions in android(upto version 28). You can see the class description in the class itself.
 
 **ParametrizedFactory**  
-This class is responsible for constructor of viewModel by reflection.(Shorter approach is here)
-[ParametrizedFactory Implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/ParametrizedFactory)
+This class is responsible for constructor of viewModel by reflection.(Shorter approach is [here](https://github.com/ranjandas503/AndroidExtensions/wiki/ViewModelUtils))  
+[ParametrizedFactory Implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/ParametrizedFactory)  
+
+**MultipleParametrizedFactory**  
+This class is responsible for constructor of viewModel by for multiple objects(Shorter approach is [here](https://github.com/ranjandas503/AndroidExtensions/wiki/ViewModelUtils))  
+[MultipleParametrizedFactory Implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/MultipleParametrizedFactory)  
