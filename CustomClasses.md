@@ -8,3 +8,7 @@ This abstract class is responsible for loading of data in Recyclerview. It's jus
 
 **PermissionManager**  
 This class is responsible for handling permissions in android(upto version 28). You can see the class description in the class itself.
+
+**ParametrizedFactory**  
+This class is responsible for constructor of viewModel by reflection.(Shorter approach is here)
+[ParametrizedFactory Implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/ParametrizedFactory)
