@@ -19,4 +19,6 @@ Return your provided viewModel with single parameter. Here **V** is your ViewMod
 Return your provided viewModel with multiple parameter. Here **V** is your ViewModel class. Pass array of constructors in `constructorObject`  
 
 > **Usage**  
-`val viewModel = initViewModel("customObject",MyViewModel::class.java)`  
+`val viewModel = initViewModel(customObject,MyViewModel::class.java)`   
+  OR  
+`val viewModel = initViewModel(YourViewModel(YourViewModelConstructor), YourViewModel::class.java)` 
