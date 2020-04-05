@@ -2,6 +2,8 @@
 
 They are divided in several categories, Below are the categories they are defined. Below all this are extension function files so you don't need class name just call the method directly.  
 > **Note: _Some of them require some default objects to call. Like `hidekeyboard()` in `ActivityUtils` require activity scope to call `hidekeyboard()`._**
+
+Like for application context you can use ```applicationContext``` anywhere in the app.
 ***
 
 
