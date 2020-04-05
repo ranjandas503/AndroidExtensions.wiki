@@ -5,4 +5,4 @@ class NotificationAdvisoryViewHolder(itemView: AdapterNotificationAdvisoryBindin
     CustomViewHolder<NotificationAdvisoryModel, AdapterNotificationAdvisoryBinding>(itemView)
 ```
 
-Here <b>itemView</b> is Data binding class.
+Here <b>itemView</b> is Layout Data binding class.
