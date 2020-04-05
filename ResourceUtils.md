@@ -28,13 +28,13 @@ Return font from resources font folder.  Like `R.font.<fontResourceID>`
 * `dimen(@DimenRes dimenId: Int, context: Context = appCtx)`  
 Return dimen from dimens resources. Like `R.dimen.<dimen resource>`.  
 
-* `dimenInteger(@IntegerRes dimenIntId: Int, context: Context = appCtx):Int`  
+* `integerRes(@IntegerRes dimenIntId: Int, context: Context = appCtx):Int`  
 Return dimen integer from dimens. Like `R.integer.<dimen integer dimenIntID>`
 
-* `dimenIntArray(@ArrayRes dimenArrayIntId: Int, context: Context = appCtx):Array<Int>`  
+* `intArray(@ArrayRes dimenArrayIntId: Int, context: Context = appCtx):Array<Int>`  
 Return int array from dimens. Like `R.array.<dimen arrayID>`
 
-* `dimenStringArray(@ArrayRes dimenArrayStringId: Int, context: Context = appCtx): Array<String>`  
+* `stringArray(@ArrayRes dimenArrayStringId: Int, context: Context = appCtx): Array<String>`  
 Return string array from dimens. Like `R.array.<dimen stringArrayID>`
 
 > **Note: All the above method requires `ApplicationContext`, which is provided by default. However, in case of theme and context switching. `Context` is must required after theme or context change. All of them are basically resource pickers, like we write `R.string.<string resource>`,`R.drawable.<drawable resource>` and so on.**  
