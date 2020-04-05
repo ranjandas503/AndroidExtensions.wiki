@@ -3,7 +3,7 @@
 
 ```
 class AdapterLazyRecycler(recyclerView: RecyclerView) :
-    LazyRecyclerAdapter<CustomModel, CustomViewHolder, LazyLoadViewHolder>(recyclerView) {
+    LazySwappableRecyclerAdapter<CustomModel, CustomViewHolder, LazyLoadViewHolder>(recyclerView) {
 
     override fun onBindHolder(holder: CustomViewHolder, data: CustomModel, position: Int) {
         holder.bindViews(data)
