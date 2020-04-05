@@ -16,3 +16,12 @@ This class is responsible for constructor of viewModel by reflection.(Shorter ap
 **MultipleParametrizedFactory**  
 This class is responsible for constructor of viewModel by for multiple objects(Shorter approach is [here](https://github.com/ranjandas503/AndroidExtensions/wiki/ViewModelUtils))  
 [MultipleParametrizedFactory Implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/MultipleParametrizedFactory)  
+
+**CustomRecyclerAdapter** 
+This abstract class is responsible for loading of data in Recyclerview. It's just a simple recyclerview class. Where you have to provide view for binding.  
+[RecyclerAdapter implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/CustomRecyclerAdapter)
+
+**CustomViewHolder**
+This class is responsible for making fast ViewHolder implementation. 
+[CustomViewHolder implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/CustomViewHolder)
+
