@@ -2,7 +2,7 @@
 > AdapterClass for recyclerview
 ```
 class AdapterRecycler(recyclerView: RecyclerView):
-    RecyclerAdapter<CustomModel, CustomViewHolder>(recyclerView) {
+    SwappableRecyclerAdapter<CustomModel, CustomViewHolder>(recyclerView) {
 
     override fun onBindHolder(holder: CustomViewHolder, data: CustomModel, position: Int) {
         holder.bindViews(data)
