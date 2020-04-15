@@ -38,9 +38,9 @@ Return int array from dimens. Like `R.array.<dimen arrayID>`
 Return string array from dimens. Like `R.array.<dimen stringArrayID>`   
 
 * `getScreenWidth(): Int>`  
-Return width of your android screen`  
+Return width of your android screen  
 
 * `getScreenHeight(): Int>`  
-Return height of your android screen`  
+Return height of your android screen  
 
 > **Note: All the above method requires `ApplicationContext`, which is provided by default. However, in case of theme and context switching. `Context` is must required after theme or context change. All of them are basically resource pickers, like we write `R.string.<string resource>`,`R.drawable.<drawable resource>` and so on.**  
