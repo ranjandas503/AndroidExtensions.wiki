@@ -21,11 +21,11 @@ This class is responsible for constructor of viewModel by for multiple objects(S
 This abstract class is responsible for loading of data in Recyclerview. It's just a simple recyclerview class. Where you have to provide view for binding.  
 [RecyclerAdapter implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/CustomRecyclerAdapter)
 
-**CustomViewHolder**
+**CustomViewHolder**  
 This class is responsible for making fast ViewHolder implementation. 
 [CustomViewHolder implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/CustomViewHolder)
 
-**NetworkObserver**
+**NetworkObserver**  
 This class is responsible observing live network connection. 
 [NetworkObserver implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/NetworkObserver)
 
