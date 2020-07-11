@@ -25,3 +25,7 @@ This abstract class is responsible for loading of data in Recyclerview. It's jus
 This class is responsible for making fast ViewHolder implementation. 
 [CustomViewHolder implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/CustomViewHolder)
 
+**NetworkObserver**
+This class is responsible observing live network connection. 
+[NetworkObserver implementation](https://github.com/ranjandas503/AndroidExtensions/wiki/NetworkObserver)
+
