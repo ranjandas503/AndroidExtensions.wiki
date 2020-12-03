@@ -107,4 +107,10 @@ Method to get String date from millis.
 Method to convert 12 hours time hh:mm to 24 hours time.  
 
 * `getMillisFromHHMMSS(hhmmss: String): Long`  
-Method to get milliseconds from HHMMSS.
+Method to get milliseconds from HHMMSS.    
+
+* `getUtcDateTime(dateAndTime: String?): String`  
+Method to get get utc time from provided date and time provided date and time must be in "yyyy/MM/dd HH:mm:ss" format i.e., "2020/20/03 04:50:00".    
+
+* `utcToDateTime(utcDate: String?, sdf: SimpleDateFormat): Date`  
+Converts UTC time formatted as ISO to device local time.    
